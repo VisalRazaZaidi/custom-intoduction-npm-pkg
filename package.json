@@ -1,0 +1,15 @@
+{
+  "name": "hello-visal",
+  "version": "1.1.1",
+  "description": "Creating your own `npx` introduction command can be a fun and useful project! The `npx` command allows you to run Node.js-based packages without having to globally install them. Here's a step-by-step guide to creating your own `npx` introduction command:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "hello-visal": "./index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
